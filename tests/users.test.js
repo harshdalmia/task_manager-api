@@ -1,7 +1,7 @@
 const request = require("supertest");
 
-const app = require("../src/app");
-const { resetDb, useTestDb } = require("../src/config/database");
+const app = require("../task-manager-api/src/app");
+const { resetDb, useTestDb } = require("../task-manager-api/src/config/database");
 
 beforeAll(() => {
   useTestDb();
